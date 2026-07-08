@@ -1,0 +1,6 @@
+{
+  "name": "InAmigos Foundation",
+  "description": "A professional and modern NGO awareness website sharing InAmigos Foundation's mission, ongoing projects, and social impact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
